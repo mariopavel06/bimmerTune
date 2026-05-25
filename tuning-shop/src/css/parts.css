@@ -1,0 +1,320 @@
+.parts-title {
+    margin-top: 10vh;
+    margin-bottom: 6vh;
+}
+
+.parts-title h1{
+
+    color: white;
+    font-weight: bold;
+    font-size: 45px;
+}
+.parts-title img{
+
+    width: 3vw;
+
+}
+
+.parts-title p {
+
+    color: rgba(255, 255, 255, 0.6);
+
+}
+
+.parts-filter {
+  width: 100%;
+
+  margin: 50px 0;
+  padding: 20px 0;
+
+  background: linear-gradient(145deg, #1a1a1a, #111);
+
+  border-top: 1px solid rgba(255, 0, 0, 0.25);
+  border-bottom: 1px solid rgba(255, 0, 0, 0.25);
+
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+}
+
+.parts-filter-inner {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.filter-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  flex-shrink: 0;
+
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.filter-title img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.filter-options {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  flex-wrap: wrap;
+}
+
+.parts-container {
+  padding: 10px 16px;
+
+  background-color: rgba(255, 255, 255, 0.04);
+
+  border: 0;
+  border-radius: 999px;
+
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: background-color 0.2s ease, border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.parts-container:hover {
+
+  background-color: rgba(255, 0, 0, 0.12);
+  border: 0;
+
+  color: white;
+}
+
+.parts-container.active {
+  background: linear-gradient(90deg, rgba(255, 0,0,0.35), rgba(255, 0, 0, 0.65));
+
+  border-color: rgba(255, 0, 0, 0.35);
+
+  color: white;
+
+  box-shadow: 0 10px 25px rgba(255, 0, 0, 0.25);
+}
+
+.parts-container:focus-visible {
+  outline: 3px solid rgba(255, 0, 0, 0.45);
+  outline-offset: 3px;
+}
+
+.shop-parts {
+
+  width: 100%;
+  padding: 50px 0;
+
+}
+
+.shop-parts-grid {
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 20px;
+}
+
+
+.part {
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+  min-height: 410px;
+
+
+  color: white;
+}
+
+.part img {
+
+  width: 100%;
+  height: 200px;
+  object-fit:cover;
+
+  border-radius: 12px;
+
+}
+
+.part h5 {
+
+  color: rgba(255, 0, 0, 0.65);
+  font-weight: 600;
+  font-size: 16px;
+
+  margin: 5px 0px 0px 10px;
+
+}
+
+.part h2 {
+
+  font-size: 23px;
+  font-weight: 600;
+
+  margin: 3px 0px 0px 10px;
+}
+
+.part p {
+
+  color:rgba(255, 255, 255, 0.6);
+  font-weight: 400;
+  font-size: 14px;
+
+  margin: 19px 0px 0px 10px;
+
+}
+
+.price-button {
+
+  margin-top: auto;
+  padding: 15px 10px 10px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+.part h3 {
+
+  color: rgba(255, 0, 0, 0.65);
+  font-weight: bold;
+
+}
+
+.part button {
+
+  background-color: rgba(255, 0, 0, 0.65);
+  padding: 5px 8px;
+
+  color: white;
+  font-weight: 600;
+
+  border: 0;
+  border-radius: 12px;
+}
+
+.parts-band {
+
+  margin-top: 40px;
+  padding: 60px;
+  text-align: center;
+
+  color: white;
+  
+  background-color:rgba(0, 0, 0, 0.35);
+}
+
+.parts-band-content h4 {
+
+  font-weight: bold;
+
+}
+
+.parts-band-content p {
+  
+  color:rgba(255, 255, 255, 0.6);
+
+}
+
+.featured-brands {
+
+  color: white;
+  padding-top: 40px;
+
+}
+
+.featured-brands-grid {
+
+  margin: 40px 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+
+  gap: 30px;
+}
+
+.brand {
+
+  padding: 10px 20px;
+
+  background-color:rgba(255, 255, 255, 0.04);
+
+  border-radius: 16px;
+
+  height: 80px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.brand p{
+
+  font-weight: 600;
+  font-size: 17px;
+
+  text-align: center;
+
+  margin: 0;
+}
+
+.shop-btn {
+  padding: 10px 20px;
+  position: fixed;
+
+  bottom: 24px;
+  right: 24px;
+  z-index: 999;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+  background-color: rgba(255, 0, 0, 0.65);
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  border: 0;
+  border-radius: 16px;
+
+  cursor: pointer;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+.shop-btn:hover{
+  background-color: rgba(255, 0, 0, 0.85);
+  color: white;
+
+}
+
+.current-cart {
+  margin-top: 50px;
+}
+
+.checkout .checkout-btn {
+
+  background-color: rgba(255, 0, 0, 0.65);
+
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+
+  padding: 15px 20px;
+  border-radius: 17px;
+  border: 0;
+
+}

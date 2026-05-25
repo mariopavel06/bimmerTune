@@ -1,0 +1,17 @@
+# React dependencies/build
+tuning-shop/node_modules/
+tuning-shop/dist/
+tuning-shop/dist-ssr/
+
+# Logs
+*.log
+
+# Environment files
+.env
+*.local
+
+# Editor/system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

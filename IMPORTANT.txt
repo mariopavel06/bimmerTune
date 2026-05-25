@@ -1,0 +1,22 @@
+This is how to run the project:
+
+1. tuning-shop
+This is the React frontend.
+
+To run it:
+- Open the tuning-shop folder in a terminal.
+- Run npm install if node_modules is not included.
+- Then run "npm run dev".
+- Go to "http://localhost:5173/"
+
+2. tuning-api
+This is the PHP backend used with XAMPP.
+
+To run it:
+- Copy the tuning-api folder into the XAMPP htdocs folder.
+- Start APACHE and MySQL in XAMPP.
+- The backend is at: http://localhost/tuning-api/
+
+Database:
+- Import the provided SQL database file into phpMyAdmin.
+- The database name should be car_tuning.
